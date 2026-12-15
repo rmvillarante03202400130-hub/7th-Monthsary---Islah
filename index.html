@@ -806,6 +806,10 @@ function removeMusicStartListeners() {
     document.removeEventListener('click', startBackgroundMusic);
     document.removeEventListener('touchstart', startBackgroundMusic);
     document.removeEventListener('keydown', startBackgroundMusic);
+
+    window.addEventListener("load", () => {
+    startBackgroundMusic();
+});
 }
 document.addEventListener('click', startBackgroundMusic);
 document.addEventListener('touchstart', startBackgroundMusic, { passive: true });

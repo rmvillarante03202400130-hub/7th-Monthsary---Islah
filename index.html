@@ -1,0 +1,1062 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Seven Months with My Dearest, Islah 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Quicksand', sans-serif;
+    text-align: center;
+    color: #805b91;
+    background: linear-gradient(135deg,
+        #ffd6e7, #d9e9ff, #ead8ff, #fff0b8);
+    background-size: 300% 300%;
+    animation: backgroundMove 12s ease infinite;
+}
+
+@keyframes backgroundMove {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    padding: 40px 15px 70px;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(2rem, 6vw, 3.3rem);
+    color: #d65e9d;
+    text-shadow: 2px 3px white;
+}
+
+.subtitle {
+    margin-top: 12px;
+    line-height: 1.8;
+}
+
+.name {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.2rem;
+    color: #a45bbd;
+    margin: 15px;
+}
+
+.instruction {
+    margin-top: 20px;
+    color: #a35c9b;
+    font-weight: 700;
+}
+
+/* PROGRESS */
+
+.progress {
+    margin: 20px auto;
+    max-width: 320px;
+    background: rgba(255,255,255,.6);
+    border-radius: 20px;
+    padding: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #f3d4eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg,
+        #ff8fc4, #9d9bf4, #ffda75);
+    transition: width .5s ease;
+}
+
+/* CAKE */
+
+.cake-area {
+    width: 340px;
+    max-width: 95vw;
+    height: 330px;
+    margin: 45px auto 10px;
+    position: relative;
+}
+
+.cake {
+    position: absolute;
+    width: 280px;
+    height: 200px;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: 1s;
+}
+
+.cake-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 12px 12px 20px 20px;
+    box-shadow: inset 0 -9px rgba(0,0,0,.06),
+                0 5px 12px rgba(100,50,100,.12);
+}
+
+.layer-bottom {
+    width: 280px;
+    height: 75px;
+    bottom: 0;
+    background: #b99ae9;
+    border-top: 12px solid #e0c9ff;
+}
+
+.layer-middle {
+    width: 235px;
+    height: 65px;
+    bottom: 70px;
+    background: #91cdef;
+    border-top: 12px solid #c7edff;
+}
+
+.layer-top {
+    width: 190px;
+    height: 60px;
+    bottom: 130px;
+    background: #f3a8ce;
+    border-top: 13px solid #ffe0ef;
+    border-radius: 50% 50% 12px 12px;
+    z-index: 2;
+}
+
+.layer-top::after {
+    content: "💗";
+    position: absolute;
+    top: 12px;
+    left: 80px;
+    font-size: 23px;
+}
+
+.layer-middle::after {
+    content: "♡ 7 MONTHS ♡";
+    position: absolute;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    top: 24px;
+    left: 65px;
+}
+
+.layer-bottom::after {
+    content: "ISLAH";
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 5px;
+    top: 28px;
+    left: 104px;
+}
+
+.plate {
+    position: absolute;
+    width: 310px;
+    height: 22px;
+    background: white;
+    border-radius: 50%;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 6px 12px #ba8cbd;
+}
+
+/* SEVEN CANDLES */
+
+.candles {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.candle {
+    width: 17px;
+    height: 62px;
+    position: relative;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 0;
+    background: repeating-linear-gradient(
+        45deg,
+        white 0px,
+        white 6px,
+        #ff9ecb 6px,
+        #ff9ecb 12px
+    );
+    transition: .3s;
+}
+
+.candle:nth-child(2n) {
+    background: repeating-linear-gradient(
+        45deg,
+        white 0px,
+        white 6px,
+        #a9caff 6px,
+        #a9caff 12px
+    );
+}
+
+.candle:nth-child(3n) {
+    background: repeating-linear-gradient(
+        45deg,
+        white 0px,
+        white 6px,
+        #c6a3ed 6px,
+        #c6a3ed 12px
+    );
+}
+
+.candle:hover:not(.blown) {
+    transform: translateY(-7px) scale(1.1);
+}
+
+.candle .flame {
+    position: absolute;
+    width: 15px;
+    height: 23px;
+    background: #ffca55;
+    border-radius: 50% 50% 40% 40%;
+    top: -27px;
+    left: 1px;
+    box-shadow: 0 0 12px #ffbb36,
+                0 0 25px #ffdc70;
+    animation: flicker .5s infinite alternate;
+}
+
+@keyframes flicker {
+    from { transform: rotate(-8deg) scale(1); }
+    to { transform: rotate(8deg) scale(.85); }
+}
+
+.candle.blown .flame {
+    animation: blowOut .5s forwards;
+}
+
+@keyframes blowOut {
+    to {
+        opacity: 0;
+        transform: translateY(-25px) scale(.1);
+    }
+}
+
+.candle.blown {
+    opacity: .65;
+    cursor: default;
+    transform: translateY(8px);
+}
+
+/* MESSAGE CARD */
+
+.message-card {
+    max-width: 480px;
+    min-height: 175px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,.7);
+    border: 2px solid white;
+    box-shadow: 0 10px 30px #b58bc455;
+    line-height: 1.9;
+    transition: .3s;
+}
+
+.message-card h2 {
+    color: #d65e9d;
+    font-family: 'Pacifico', cursive;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.message-card p {
+    white-space: pre-line;
+}
+
+.counter {
+    margin-top: 15px;
+    color: #b06cb7;
+    font-weight: bold;
+}
+
+/* FINAL POEM */
+
+.final-poem {
+    display: none;
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 30px 22px;
+    background: rgba(255,255,255,.85);
+    border: 3px solid white;
+    border-radius: 25px;
+    box-shadow: 0 0 35px #e6a9d9;
+    line-height: 2;
+    animation: reveal 1.5s ease;
+    scroll-margin-top: 24px;
+    text-align: left;
+}
+
+.final-poem h2 {
+    font-family: 'Pacifico', cursive;
+    color: #d65e9d;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.final-poem p {
+    white-space: pre-line;
+    text-align: left;
+}
+
+.signature {
+    margin-top: 25px;
+    font-family: 'Pacifico', cursive;
+    font-size: 1.3rem;
+    color: #a45bbd;
+    text-align: left;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* CAKE SLICING */
+
+.cake.sliced .layer-top {
+    animation: sliceCake 1.5s forwards;
+}
+
+@keyframes sliceCake {
+    0% { transform: translateX(-50%) rotate(0); }
+    40% { transform: translateX(-50%) rotate(-3deg); }
+    100% {
+        transform: translateX(15px) translateY(-25px)
+                   rotate(12deg);
+    }
+}
+
+.cake.sliced .layer-middle {
+    animation: sliceMiddle 1.5s forwards;
+}
+
+@keyframes sliceMiddle {
+    to {
+        clip-path: polygon(0 0, 100% 0, 80% 100%, 0 100%);
+    }
+}
+
+.slice-message {
+    display: none;
+    color: #d65e9d;
+    font-family: 'Pacifico', cursive;
+    font-size: 1.3rem;
+    margin: 15px;
+    animation: reveal 1s;
+}
+
+/* HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 1;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: .9rem;
+    color: #956e9c;
+}
+
+@media(max-width:400px) {
+    .cake-area {
+        transform: scale(.9);
+        transform-origin: top center;
+        margin-bottom: -20px;
+    }
+
+    .candles {
+        gap: 9px;
+    }
+
+    .candle {
+        width: 16px;
+    }
+}
+
+/* Background music is intentionally invisible to visitors. */
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Happy 7th Monthsary! 💗</h1>
+
+    <p class="subtitle">
+        Seven months of love, laughter, memories, and us.
+    </p>
+
+    <div class="name">For my Dearest, Islah ♡</div>
+
+    <p>
+        I prepared something sweet for you,
+        my babii.
+    </p>
+
+    <!-- BACKGROUND MUSIC: the developer supplies the audio file in assets/music/ -->
+    <audio id="backgroundSong" autoplay loop preload="auto"></audio>
+
+    <div class="progress">
+        <p id="progressText">0 out of 7 candles blown 💗</p>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <p class="instruction" id="instruction">
+        Click each candle to blow it out, my love! 🕯️
+        <br>
+        Each candle has a little message from me.
+    </p>
+
+    <!-- CAKE -->
+
+    <div class="cake-area">
+
+        <div class="candles" id="candles">
+
+            <button class="candle" aria-label="Blow candle 1">
+                <span class="flame"></span>
+            </button>
+
+            <button class="candle" aria-label="Blow candle 2">
+                <span class="flame"></span>
+            </button>
+
+            <button class="candle" aria-label="Blow candle 3">
+                <span class="flame"></span>
+            </button>
+
+            <button class="candle" aria-label="Blow candle 4">
+                <span class="flame"></span>
+            </button>
+
+            <button class="candle" aria-label="Blow candle 5">
+                <span class="flame"></span>
+            </button>
+
+            <button class="candle" aria-label="Blow candle 6">
+                <span class="flame"></span>
+            </button>
+
+            <button class="candle" aria-label="Blow candle 7">
+                <span class="flame"></span>
+            </button>
+
+        </div>
+
+        <div class="cake" id="cake">
+            <div class="cake-layer layer-top"></div>
+            <div class="cake-layer layer-middle"></div>
+            <div class="cake-layer layer-bottom"></div>
+        </div>
+
+        <div class="plate"></div>
+
+    </div>
+
+    <div class="slice-message" id="sliceMessage">
+        A little slice of love, just for you! 🍰
+    </div>
+
+    <!-- INDIVIDUAL CANDLE MESSAGE -->
+
+    <div class="message-card" id="messageCard">
+
+        <h2 id="messageTitle">
+            A little something for you 💌
+        </h2>
+
+        <p id="messageText">
+            My babii, every candle represents a little
+            piece of my love for you.
+
+            Go ahead and blow the first one! ♡
+        </p>
+
+        <div class="counter" id="counter">
+            Candle 1 of 7
+        </div>
+
+    </div>
+
+    <!-- FINAL POEM -->
+
+    <div class="final-poem" id="finalPoem">
+
+        <h2> Pitong Buwan, At Marami Pang Bukas ♡</h2>
+
+        <p>
+           
+          Para sa aking mahal, aking babii, aking paruparo, at aking tahanan.
+
+          Pitong buwan na ang nakalilipas,
+          Nang ang dalawang pusong hindi naman naghahanap ay nagtagpo sa hindi inaasahang landas.
+          Wala akong planong makatagpo ng isang tulad mo,
+          Wala rin akong inaasahang may darating na magpapabago sa mundo ko.
+
+          Ngunit heto tayo ngayon, mahal ko,
+          Pitong buwang puno ng alaala, tawanan, lambingan, at mga sandaling atin lamang ang nakaaalam.
+          Kung babalikan ko ang araw na una kitang nakilala,
+          Hindi ko maiwasang mapangiti sa isipin na napakaswerte ko pala.
+
+          Hindi ko alam kung anong ginawa ko upang pagpalain nang ganito,
+          Na sa dami ng taong maaaring makasalubong sa mundong ito,
+          Ikaw pa ang naging bahagi ng aking kuwento.
+          Ikaw na hindi ko hiniling, ngunit ngayo'y ayaw kong mawala sa puso ko.
+
+          Hindi naging perpekto ang pitong buwang ito,
+          May mga araw na hindi natin nagkaintindihan,
+          May mga salitang hindi natin naipaliwanag nang maayos,
+          May mga pagkakataong ang lambing ay napalitan ng katahimikan,
+          At may mga sandaling pareho tayong nasaktan kahit hindi naman iyon ang ating layunin.
+
+          May mga pagkakataong ang aking tawa ay hindi mo naunawaan,
+          Na ang akala kong pagpapakita ng tuwa ay naging dahilan ng iyong pangamba.
+          May mga tanong akong hindi mo nagustuhan ang dating,
+          Gayong ang nais ko lamang ay mas makilala ka sa bawat sandali.
+
+          At sa mga pagkakataong iyon, mahal ko,
+          Natutunan kong hindi sapat na mabuti ang aking intensiyon.
+          Kailangan ko ring unawain kung paano ka naaapektuhan,
+          Dahil ang pagmamahal ay hindi lamang tungkol sa nais kong iparamdam,
+          Kundi pati sa nararamdaman mong hindi mo laging kayang ipaliwanag.
+
+          Patawad kung may mga pagkakataong hindi kita naunawaan,
+          Kung ang aking mga kilos ay nagdulot sa'yo ng kalungkutan.
+          Hindi ko man maibabalik ang mga sandaling iyon,
+          Nais kong matuto upang mas mapangalagaan ang puso mo sa mga susunod na panahon.
+
+          Ngunit mahal, kung may isang bagay akong natutunan sa ating pagsasama,
+          Iyon ay hindi kailangang maging perpekto ang dalawang taong nagmamahalan.
+          Minsan, kailangan nating huminto upang makinig,
+          Minsan, kailangan nating magpakumbaba upang muling lumapit,
+          At minsan, kailangan lamang nating yakapin ang isa't isa
+          Upang maalalang iisa pa rin ang ating pinipiling mahalin.
+
+          Hindi ko alam kung anong mga pagsubok ang naghihintay sa atin,
+          Kung ilang luha pa ang kailangan nating punasan,
+          Kung ilang tampuhan ang kailangan nating ayusin,
+          O kung ilang beses pa nating kailangang piliin ang isa't isa sa kabila ng lahat.
+
+          Ngunit hindi ko hinihiling na wala tayong maging problema.
+          Ang hinihiling ko lamang ay huwag nating kalimutang magkasama tayo.
+          Kapag mabigat na ang mundo, maaari kang sumandal sa aking balikat.
+          Kapag hindi mo na kayang pigilan ang luha, narito ang aking mga bisig upang yakapin ka.
+          Kapag wala kang masabi, maaari tayong manahimik.
+          At kapag napagod ka, hindi mo kailangang magpanggap na malakas ka.
+
+          Hindi mo kailangang maging masaya sa lahat ng pagkakataon,
+          Hindi mo kailangang itago ang iyong mga kahinaan sa aking harapan.
+          Hindi mo kailangang dalhin ang buong mundo sa iyong mga balikat,
+          Dahil hangga't pinahihintulutan mo ako, handa akong maging pahingahan mo.
+
+          At kung kailangan mo ng panahon, maghihintay ako.
+          Kung kailangan mo ng espasyo, igagalang ko.
+          Kung kailangan mo ng makikinig, narito ang aking mga tainga.
+          At kung kailangan mo lamang ng yakap,
+          Hindi ko ipagkakait ang mga bisig na sabik kang salubungin.
+
+          My babii, my love, my dearest,
+          Kung alam mo lamang kung gaano ako kaswerte.
+          Sa lahat ng taong maaari kong makilala,
+          Ako pa ang nabigyan ng pagkakataong mahalin ka.
+
+          Ikaw ang aking munting kaligayahan sa mga ordinaryong araw,
+          Ang aking paboritong abala sa gitna ng maraming gawain.
+          Ikaw ang dahilan kung bakit may mga ngiting kusang lumalabas,
+          At ang taong kahit sa simpleng bagay ay nagagawang magpakilig sa akin nang hindi sinasadya.
+
+          Minsan, natatawa ako sa mga ginagawa mo,
+          Hindi dahil nais kitang pagtawanan o ipahiya,
+          Kundi dahil hindi ko mapigilang matuwa sa'yo.
+          May mga sandaling napakaganda mong pagmasdan,
+          Na nauuna ang aking ngiti bago ko pa maipaliwanag ang aking nararamdaman.
+
+          Sana'y hindi mo kailanman maramdaman na kailangan mong baguhin ang iyong sarili upang mahalin kita.
+          Sana'y malaya kang maging ikaw sa piling ko.
+          Dahil hindi lamang ang magagandang bahagi mo ang nais kong makilala,
+          Kundi pati ang mga bahaging hindi mo basta-basta ipinapakita sa iba.
+
+          Gusto kong malaman ang iyong mga paborito,
+          Ang mga kantang paulit-ulit mong pinakikinggan,
+          Ang mga pagkaing nagpapasaya sa'yo,
+          Ang mga bagay na kinagigiliwan mo,
+          Pati ang maliliit na detalye na maaaring hindi mo na mapansin.
+
+          Hindi dahil kailangan kong malaman ang lahat upang mahalin ka,
+          Kundi dahil sa bawat bagay na natutuklasan ko tungkol sa'yo,
+          Mas lalo kong nauunawaan kung gaano ka kaganda bilang isang tao.
+
+          At kung hardin ang iyong puso,
+          Aaminin kong hindi ako marunong magtanim.
+          Hindi ako bihasang hardinero na alam ang lahat ng paraan upang mag-alaga,
+          Ngunit handa akong matuto, magdilig, maghintay, at mag-aruga.
+
+          Hindi kita pipilitin na mamukadkad sa bawat panahon,
+          Hindi kita sisisihin kapag may mga araw kang hindi namumulaklak.
+          Dahil alam kong maging ang pinakamagagandang bulaklak ay nangangailangan ng pahinga,
+          At nais kong maging isang taong hindi lamang humahanga sa ganda mo,
+          Kundi marunong ding mag-alaga sa'yo kapag hindi mo kayang alagaan ang sarili mo.
+
+          At kung ikaw naman ay isang paruparong malayang lumilipad,
+          Hindi ko gugustuhing bihagin ang iyong mga pakpak.
+          Hindi kita pipigilang abutin ang iyong mga pangarap,
+          Hindi kita gagawing bilanggo ng aking pagmamahal.
+
+          Lumipad ka, mahal ko. Abutin mo ang mga pangarap mo.
+          At kung mapagod ka sa gitna ng iyong paglalakbay,
+          Sana'y maalala mong mayroon kang isang taong naghihintay sa iyong pagbabalik.
+          Hindi upang pigilan kang muling lumipad,
+          Kundi upang ipaalala na mayroon kang lugar na maaari mong pahingahan.
+
+          Dahil hindi ko nais na maging kulungan mo,
+          Nais kong maging tahanang kusang mong pipiliing balikan.
+
+          At kung minsan ay matanong mo kung bakit ikaw,
+          Kung bakit sa dami ng tao ay ikaw ang aking minahal,
+          Siguro hindi ko kayang ibigay ang lahat ng dahilan,
+          Ngunit alam kong sa bawat araw na nakikilala kita,
+          Mas lalo kong nauunawaan kung bakit puso ko ang kusang pumili sa'yo.
+
+          Bago kita nakilala, may mga bahagi ng aking sarili na hindi ko maintindihan.
+          May mga alaalang dala-dala ko mula sa nakaraan,
+          Mga takot na hindi ko masabi, mga sugat na hindi ko maipaliwanag,
+          At mga panahong tila ang mundo ay puro kalituhan at pangamba.
+
+          Hindi mo man binura ang lahat ng iyon,
+          Naging bahagi ka ng aking paghilom.
+          Sa piling mo, natutunan kong muling ngumiti,
+          Na hindi lahat ng pagdating ay may dalang sakit,
+          At hindi lahat ng yakap ay kailangang katakutan.
+
+          Salamat dahil naging bahagi ka ng aking panibagong simula.
+          Salamat dahil sa hindi mo man namamalayan,
+          Tinulungan mo akong makita na may liwanag pa rin sa kabila ng aking nakaraan.
+
+          Ngunit mahal, nais kong malaman mong hindi mo kailangang maging tagapagligtas ko.
+          Hindi mo kailangang akuin ang mga sugat na hindi ikaw ang nagdulot.
+          Ang paghilom ko ay responsibilidad ko ring pangalagaan,
+          At ang nais ko lamang ay sabay nating harapin ang buhay nang may pagmamahal at pag-unawaan.
+
+          Pitong buwan pa lamang ito ng ating kuwento,
+          Ngunit napakarami ko nang nais isulat sa mga susunod na pahina.
+          May mga lugar pa tayong hindi napupuntahan,
+          Mga pagkaing hindi pa natin natitikman,
+          Mga awiting hindi pa natin sabay na napakikinggan,
+          Mga litrato pang hindi natin nakukunan,
+          At napakaraming alaalang naghihintay na mabuo nating dalawa.
+
+          Hindi ko alam kung ilang pahina ang mayroon ang ating kuwento,
+          Hindi ko alam kung gaano kahaba ang bawat kabanata.
+          Ngunit kung may pagkakataon akong pumili ng makakasama sa bawat pahina,
+          Ikaw ang nais kong makasulat sa tabi ng aking pangalan.
+
+          Kaya ngayong pitong buwan na tayo,
+          Hindi lamang ang mga masasayang araw ang nais kong ipagdiwang.
+          Ipinagdiriwang ko rin ang mga araw na pinili nating magkaintindihan,
+          Ang mga pagkakataong humingi tayo ng tawad,
+          Ang mga sandaling natuto tayong makinig,
+          At ang bawat pagkakataong muli nating piniling magmahal.
+
+          Happy seventh month, my babii.
+          My love, my dearest, my treasure, my tomboy, my wifey.
+
+          Kung may isang bagay akong hihilingin sa mga susunod nating buwan,
+          Hindi iyon ang isang relasyong walang tampuhan o hindi pagkakaunawaan.
+          Ang hiling ko ay isang relasyong marunong makinig,
+          Marunong magpatawad, marunong maghintay,
+          At higit sa lahat, marunong magmahal kahit hindi laging madali.
+
+          Pitong buwan na ang nakalipas, at pitong buwan pa lamang ito ng napakarami nating maaaring maranasan.
+
+          Kung ang unang pitong buwan ay naging dahilan upang mas lalo kitang mahalin,
+          Sana'y ang mga susunod pang buwan ay maging dahilan upang mas lalo kitang makilala.
+
+          At kapag dumating ang panahong balikan natin ang tulang ito,
+          Sana'y mapangiti tayo sa lahat ng pinagdaanan natin.
+          Sa mga iyak, tawanan, tampuhan, yakapan, at mga simpleng sandaling atin lamang.
+
+          Sana'y masabi nating hindi naging madali ang lahat,
+          Ngunit napakaganda ng naging paglalakbay.
+
+          Dahil sa huli, sa dami ng taong maaari kong makasama,
+          Sa dami ng landas na maaari kong tahakin,
+          At sa dami ng kuwentong maaari kong isulat...
+
+          Napakaswerte kong ang isa sa pinakamagagandang kabanata ng buhay ko ay ikaw ang kasama.
+
+          At kung muli akong bibigyan ng pagkakataong magsimula,
+          Kung muli akong ibabalik sa araw na hindi pa kita kilala,
+          Sana'y matagpuan pa rin kita sa parehong hindi inaasahang paraan.
+
+          Dahil hindi ko man alam kung paano nagsimula ang lahat,
+          Alam kong sa bawat araw na lumilipas,
+          Mas lalo akong nagpapasalamat na ikaw ang naging bahagi ng aking mundo.
+
+          Pitong buwan na, mahal ko. Hindi pa ito ang huling pahina. Marami pa tayong bukas na susulatan.
+
+          At sa bawat pahinang iyon, sana'y ikaw pa rin ang aking paruparo,
+          Ang bulaklak sa harding nais kong alagaan,
+          Ang panalanging hindi ko pagsasawaang ipagpasalamat,
+          At ang tahanang hindi ko kailangang piliting hanapin.
+        </p>
+
+        <div class="signature">
+            Mahal na mahal kita, Aking Islah. 💗
+            <br>
+            Forever yours, Minamahal mong Bebu.
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with endless love, just for you, My dearest, Islah.
+        <br>
+        7 Months Down, Forever To Go. 💗
+    </div>
+
+</div>
+
+<script>
+
+
+// BACKGROUND MUSIC — DEVELOPER SETUP ONLY
+// 1. Put your chosen song inside: assets/music/
+// 2. Change the filename below to match the audio file exactly.
+// 3. Keep the assets folder beside this HTML file when publishing/sharing the website.
+// Visitors cannot upload or replace the song.
+const DEVELOPER_SONG = 'assets/music/O Kay Saya - Seth Yuri.mp3';
+const backgroundSong = document.getElementById('backgroundSong');
+backgroundSong.src = DEVELOPER_SONG;
+backgroundSong.volume = 0.35;
+backgroundSong.loop = true;
+
+// Try autoplay immediately. Most browsers block audible autoplay until the
+// visitor interacts with the page, so retry quietly on their first interaction.
+let musicStarted = true;
+async function startBackgroundMusic() {
+    if (musicStarted) return;
+    try {
+        await backgroundSong.play();
+        musicStarted = true;
+        removeMusicStartListeners();
+    } catch (error) {
+        // Browser autoplay policy blocked playback; wait for a user gesture.
+    }
+}
+function removeMusicStartListeners() {
+    document.removeEventListener('click', startBackgroundMusic);
+    document.removeEventListener('touchstart', startBackgroundMusic);
+    document.removeEventListener('keydown', startBackgroundMusic);
+}
+document.addEventListener('click', startBackgroundMusic);
+document.addEventListener('touchstart', startBackgroundMusic, { passive: true });
+document.addEventListener('keydown', startBackgroundMusic);
+startBackgroundMusic();
+
+
+// SEVEN SPECIAL MESSAGES
+
+const messages = [
+
+    {
+        title: "Candle 1 — The Beginning 💗",
+        text: `I never expected someone like you
+to become such a beautiful part of my life.
+
+But here you are, My Dearest, Islah.
+The girl who made my days brighter
+and my heart a little happier.
+
+I'm so thankful our paths crossed.`
+    },
+
+    {
+        title: "Candle 2 — My Favorite Person 🌸",
+        text: `Out of all the people in this world,
+you're the one I want to tell everything to.
+
+The random stories, silly jokes,
+little achievements, and even my bad days.
+
+You're my favorite notification,
+my favorite conversation,
+and my favorite person.`
+    },
+
+    {
+        title: "Candle 3 — My Babii 🥹",
+        text: `My babii, my love, mahal ko,
+my dearest, and my sweet little tomboy.
+
+I hope you never doubt how special you are.
+
+Even in your simplest moments,
+you make me fall for you
+in ways I cannot always explain.`
+    },
+
+    {
+        title: "Candle 4 — My Safe Place 💜",
+        text: `When the world gets too loud,
+I hope you know you can always find me.
+
+I'll be your shoulder to lean on,
+your arms to come home to,
+and someone who listens without judging.
+
+You don't have to be strong all the time,
+my love. I'll be here.`
+    },
+
+    {
+        title: "Candle 5 — My Treasure 💛",
+        text: `If I could wrap up all the happiness
+you've given me into a gift,
+I'd give it all back to you.
+
+You're not something I want to take for granted.
+
+You're my treasure, my wifeyy,
+and one of the most precious blessings
+life has ever given me.`
+    },
+
+    {
+        title: "Candle 6 — I Choose You 💙",
+        text: `I won't promise that every day
+will always be perfect.
+
+But I can promise to keep trying,
+to understand you,
+to communicate with you,
+and to grow alongside you.
+
+I don't just want the easy days.
+I want to learn how to love you
+through all the days.`
+    },
+
+    {
+        title: "Candle 7 — My Forever Wish ✨",
+        text: `And for my last candle,
+I wish for more time with you.
+
+More laughter, more memories,
+more dates, more hugs,
+more little adventures,
+and more anniversaries.
+
+If I could make one wish tonight,
+it would be to keep choosing you
+for a very, very long time.
+
+I love you, Islah. ♡`
+    }
+
+];
+
+let blownCount = 0;
+let finished = false;
+
+const candles = document.querySelectorAll('.candle');
+
+const messageTitle = document.getElementById('messageTitle');
+const messageText = document.getElementById('messageText');
+const counter = document.getElementById('counter');
+const progressText = document.getElementById('progressText');
+const progressFill = document.getElementById('progressFill');
+
+// CLICK EACH CANDLE
+
+candles.forEach((candle, index) => {
+
+    candle.addEventListener('click', () => {
+
+        // Prevent blowing the same candle twice
+        if (candle.classList.contains('blown') || finished) {
+            return;
+        }
+
+        // Blow out the flame
+        candle.classList.add('blown');
+        candle.disabled = true;
+
+        blownCount++;
+
+        // Show corresponding message
+        const current = messages[index];
+
+        messageTitle.textContent = current.title;
+        messageText.textContent = current.text;
+
+        counter.textContent =
+            `Candle ${index + 1} of 7 — ${7 - blownCount} remaining`;
+
+        // Update progress
+        progressText.textContent =
+            `${blownCount} out of 7 candles blown 💗`;
+
+        progressFill.style.width =
+            (blownCount / 7 * 100) + '%';
+
+        // Celebration for each candle
+        createHearts(12);
+
+        // Check if all candles have been blown
+        if (blownCount === 7) {
+            finishCelebration();
+        }
+
+    });
+
+});
+
+// AFTER THE SEVENTH CANDLE
+
+function finishCelebration() {
+
+    finished = true;
+
+    document.getElementById('instruction').textContent =
+        "You did it, my love! All seven candles are out! 🥹";
+
+    messageTitle.textContent = "You made it! 💗";
+    messageText.textContent =
+        "Now close your eyes for a moment, my babii. " +
+        "I have one last surprise for you...";
+
+    counter.textContent = "All 7 candles blown! ♡";
+
+    // Cake slicing animation
+    setTimeout(() => {
+
+        document.getElementById('cake')
+            .classList.add('sliced');
+
+        document.getElementById('sliceMessage')
+            .style.display = 'block';
+
+        createHearts(50);
+
+    }, 1200);
+
+    // Reveal final poem
+    setTimeout(() => {
+
+        const poem = document.getElementById('finalPoem');
+
+        poem.style.display = 'block';
+
+        poem.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+
+        createHearts(70);
+
+    }, 3200);
+
+}
+
+// FLOATING HEARTS
+
+function createHearts(amount) {
+
+    const symbols = [
+        '💗', '💕', '💖', '💜',
+        '💙', '💛', '✨', '🌸'
+    ];
+
+    for (let i = 0; i < amount; i++) {
+
+        const heart = document.createElement('div');
+
+        heart.className = 'heart';
+
+        heart.textContent =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        heart.style.left = Math.random() * 100 + 'vw';
+
+        heart.style.fontSize =
+            (15 + Math.random() * 23) + 'px';
+
+        heart.style.animationDuration =
+            (4 + Math.random() * 5) + 's';
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 10000);
+
+    }
+}
+
+// CONTINUOUS FLOATING HEARTS
+
+setInterval(() => {
+    createHearts(1);
+}, 900);
+
+</script>
+
+</body>
+</html>

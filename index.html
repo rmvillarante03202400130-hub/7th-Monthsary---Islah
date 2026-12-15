@@ -791,7 +791,7 @@ backgroundSong.loop = true;
 
 // Try autoplay immediately. Most browsers block audible autoplay until the
 // visitor interacts with the page, so retry quietly on their first interaction.
-let musicStarted = true;
+let musicStarted = false;
 async function startBackgroundMusic() {
     if (musicStarted) return;
     try {
